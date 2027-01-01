@@ -1,0 +1,21 @@
+<svg width="212" height="44" viewBox="0 0 212 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Email — v@pskv.cc">
+  <defs>
+    <style>
+      .label { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .handle { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="210.5" height="42.5" rx="10" fill="#12161d" stroke="#282f3a" stroke-width="1.5"/>
+  <!-- Mail icon -->
+  <g stroke="#f0f6fc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="15" y="15.5" width="16" height="13" rx="2.5"/>
+    <polyline points="15.8,16.8 23,22.5 30.2,16.8"/>
+  </g>
+  <text x="41" y="26.5" class="label">Mail</text>
+  <text x="76" y="26.5" class="handle">v@pskv.cc</text>
+  <!-- Top-right arrow -->
+  <g stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="186" y1="26" x2="195" y2="17"/>
+    <polyline points="188.5,17 195,17 195,23.5"/>
+  </g>
+</svg>

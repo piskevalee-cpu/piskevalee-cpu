@@ -34,20 +34,6 @@ Always been fond of technology, since my very youth. Nowadays I mostly enjoy pol
 
 ## Projects & Highlights
 
-<div align="center">
-
-<a href="https://github.com/piskevalee-cpu/OpenSync">
-  <img src="./assets/opensync.png" alt="OpenSync — Your offline games, synced on your hardware." width="48.5%" />
-</a>
-&nbsp;&nbsp;
-<a href="https://dsd.pskv.cc">
-  <img src="./assets/dsd.png" alt="DSD — Dank Server Dashboard" width="48.5%" />
-</a>
-
-<br />
-
-<sub><strong><a href="https://github.com/piskevalee-cpu/OpenSync">OpenSync</a></strong> · <a href="https://opensync.pskv.cc">opensync.pskv.cc</a> — Self-hosted offline game &amp; save-diff sync over LAN</sub>
-<br />
-<sub><strong><a href="https://dsd.pskv.cc">DSD</a></strong> · <a href="https://dsd.pskv.cc">dsd.pskv.cc</a> — Lightweight dashboard for container-first Linux servers</sub>
-
-</div>
+<p align="center">
+<a href="https://github.com/piskevalee-cpu/OpenSync"><img src="./assets/opensync.png" alt="OpenSync — opensync.pskv.cc" width="48%" /></a><img src="./assets/spacer.png" alt="" width="2%" /><a href="https://dsd.pskv.cc"><img src="./assets/dsd.png" alt="DSD — dsd.pskv.cc" width="48%" /></a>
+</p>
